@@ -376,7 +376,10 @@ export function mergeSyncedListings(
             : match.description,
         headline: match.headline || inc.headline,
         photoUrl: inc.photoUrl ?? match.photoUrl,
-        photos: inc.photos && inc.photos.length > 0 ? inc.photos : match.photos,
+        photos:
+          inc.photos && inc.photos.length >= (match.photos?.length ?? 0)
+            ? inc.photos
+            : match.photos,
         sourceUrl: inc.sourceUrl ?? match.sourceUrl,
         mlsId: inc.mlsId ?? match.mlsId,
         brokerage: inc.brokerage || match.brokerage,

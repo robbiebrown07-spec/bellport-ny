@@ -29,7 +29,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci || npm install --no-package-lock
 
       - name: Refresh Bellport Village listings
         env:
@@ -43,6 +43,7 @@ jobs:
           git add public/data/seed-listings.json public/data/bellport-parcels.json public/data/sync-status.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): daily Bellport Village listing refresh ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main
             git push origin main
           fi
 
