@@ -25,7 +25,7 @@
     "annualTaxes": 71250,
     "floodZone": "X",
     "walkToMarinaMin": 16,
-    "daysOnMarket": 1,
+    "daysOnMarket": 2,
     "listedDate": "2026-12-14",
     "style": "Village Shingle Cottage",
     "archetype": "cottage",
@@ -70,7 +70,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z"
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z"
   },
   {
     "id": "bp-25-country-club-rd-72762",
@@ -98,7 +98,7 @@
     "annualTaxes": 12825,
     "floodZone": "X",
     "walkToMarinaMin": 28,
-    "daysOnMarket": 39,
+    "daysOnMarket": 40,
     "listedDate": "2026-11-06",
     "style": "2023 Transitional Colonial",
     "archetype": "bayfront",
@@ -145,7 +145,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "isFavorite": true,
     "styleSummary": "2023 white-stucco and black-casement transitional Colonial with hipped roof, tall red-brick chimney, two-story foyer, and vaulted primary suite.",
     "belowSC": false,
@@ -185,7 +185,7 @@
     "annualTaxes": 9491,
     "floodZone": "X",
     "walkToMarinaMin": 34,
-    "daysOnMarket": 52,
+    "daysOnMarket": 53,
     "listedDate": "2026-10-24",
     "style": "1955 Extended Coastal Ranch",
     "archetype": "shingle-pool",
@@ -227,7 +227,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "Warm cedar-toned sprawling Ranch with timbered front porch, wide picture windows, 2007 two-car garage wing, and mahogany gazebo deck.",
     "belowSC": false,
     "feats": [
@@ -268,7 +268,7 @@
     "annualTaxes": 6934,
     "floodZone": "X",
     "walkToMarinaMin": 31,
-    "daysOnMarket": 61,
+    "daysOnMarket": 62,
     "listedDate": "2026-10-15",
     "style": "1922 Gabled Shingle Cottage",
     "archetype": "bayfront",
@@ -307,7 +307,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "Steep-gabled 1922 weathered cedar-shingle corner cottage with full-width covered front porch and white-oak soapstone kitchen.",
     "belowSC": false,
     "feats": [
@@ -345,7 +345,7 @@
     "annualTaxes": 9206,
     "floodZone": "X",
     "walkToMarinaMin": 28,
-    "daysOnMarket": 62,
+    "daysOnMarket": 63,
     "listedDate": "2026-10-14",
     "style": "1949 Dutch-Dormered Shingle Cape",
     "archetype": "cottage",
@@ -383,7 +383,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "Natural cedar-shingle Cape cottage with full shed dormer, covered front stoop, brick path, and open fireplace living room.",
     "belowSC": false,
     "feats": [
@@ -424,7 +424,7 @@
     "yearBuilt": 1955,
     "annualTaxes": 6641,
     "floodZone": "X",
-    "daysOnMarket": 81,
+    "daysOnMarket": 82,
     "listedDate": "2026-09-25",
     "style": "1955 Clapboard Split-Level",
     "archetype": "bayfront",
@@ -464,7 +464,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "walkToMarinaMin": 37,
     "styleSummary": "Mid-century cream-clapboard split-level with brick end chimney, cantilevered upper bedroom wing, and attached single-bay garage.",
     "belowSC": false,
@@ -504,7 +504,7 @@
     "yearBuilt": 1969,
     "annualTaxes": 7591,
     "floodZone": "X",
-    "daysOnMarket": 158,
+    "daysOnMarket": 159,
     "listedDate": "2026-07-10",
     "style": "1969 Clapboard Center-Hall Colonial",
     "archetype": "bayfront",
@@ -548,7 +548,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "walkToMarinaMin": 39,
     "styleSummary": "Two-story gray-clapboard Colonial with brick-accented entry, shuttered upper facade, rear sunroom, and three-tier entertaining deck.",
     "belowSC": false,
@@ -584,7 +584,7 @@
     "annualTaxes": 37953,
     "floodZone": "X",
     "walkToMarinaMin": 22,
-    "daysOnMarket": 181,
+    "daysOnMarket": 182,
     "listedDate": "2026-06-17",
     "style": "1832 Greek Revival Farmhouse",
     "archetype": "shingle-pool",
@@ -633,7 +633,7 @@
     "personalNotes": "",
     "isSample": false,
     "isFavorite": true,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "1832 white-clapboard Greek Revival farmhouse with shuttered shed dormers, exposed-beam double-height great room, and screened porch behind a picket fence.",
     "belowSC": true,
     "feats": [
@@ -695,7 +695,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "Renovated two-level gray cedar-shake High Ranch with raised central entry stair, open-concept upper living floor, and double garage.",
     "belowSC": false,
     "feats": [
@@ -784,7 +784,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.221Z",
     "styleSummary": "Flat-roofed white-stucco Mid-Century Modern pavilion with horizontal clerestory windows and glass-enclosed fireplace sunroom.",
     "belowSC": true,
     "feats": [
@@ -852,7 +852,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "styleSummary": "Single-story cedar-and-clapboard 1950s Ranch with brick fireplace chimney, shuttered picture windows, and oak hardwood floors.",
     "belowSC": false,
     "feats": [
@@ -982,7 +982,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "styleSummary": "Five-bay ochre-clapboard Georgian estate with gabled roof dormers, paneled double-height foyer, screened porch, and carriage barn on 2 acres.",
     "belowSC": true,
     "feats": [
@@ -1050,7 +1050,7 @@
     "photos": [],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "walkToMarinaMin": 38,
     "styleSummary": "Renovated two-level coastal residence featuring an open-plan main living floor and lower-level guest suite with cathedral sunroom.",
     "belowSC": false,
@@ -1140,7 +1140,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.279Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "styleSummary": "Stately three-story 1890s Victorian with columned wraparound veranda, central gable dormer, marble hearth, and crowning widow’s walk.",
     "belowSC": true,
     "feats": [
@@ -1214,7 +1214,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.280Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "walkToMarinaMin": 37,
     "styleSummary": "Compact single-story white-clapboard 1950 cottage with gabled entry stoop, vaulted wood-beamed ceilings, and detached garage.",
     "belowSC": false,
@@ -1282,7 +1282,7 @@
     ],
     "personalNotes": "",
     "isSample": false,
-    "lastSyncedAt": "2026-12-15T08:15:51.280Z",
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z",
     "styleSummary": "Three-story weathered gray-shingle coastal Colonial with wraparound covered porch, upper dormer deck, and gambrel-inspired massing.",
     "belowSC": true,
     "feats": [
@@ -1364,7 +1364,7 @@
         "event": "Listed"
       }
     ],
-    "lastSyncedAt": "2026-12-15T08:15:51.280Z"
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z"
   },
   {
     "id": "opp-15-otis-ave",
@@ -1434,7 +1434,7 @@
         "event": "Listed"
       }
     ],
-    "lastSyncedAt": "2026-12-15T08:15:51.280Z"
+    "lastSyncedAt": "2026-12-16T04:56:12.222Z"
   },
   {
     "id": "bp-17-third-st-11537",
